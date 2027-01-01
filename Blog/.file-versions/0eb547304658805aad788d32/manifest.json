@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 2,
+  "fileName": "index.html",
+  "currentVersionId": "64f8aad0-42ac-43dd-a803-719ec9918c79",
+  "entries": [
+    {
+      "id": "64f8aad0-42ac-43dd-a803-719ec9918c79",
+      "fileName": "index.html",
+      "version": 1,
+      "label": "Version 1",
+      "createdAt": 1798831899667,
+      "source": "ai",
+      "prompt": "Create index.html right now for a clean editorial blog with a top navigation bar, featured hero post, and 3 article cards. Do not plan first—write index.html immediately.",
+      "size": 39909,
+      "mime": "text/html; charset=utf-8",
+      "kind": "html",
+      "contentPath": "0001-64f8aad0-42ac-43dd-a803-719ec9918c79.html",
+      "contentDigest": "1858d5d29aa2dff85f610a8dd78ca5d4ea2383da772d42168b6e696f17e5ed97",
+      "promptSource": "message"
+    }
+  ]
+}
